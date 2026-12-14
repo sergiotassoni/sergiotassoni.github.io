@@ -1,8 +1,8 @@
 # Tasso – Pulizia PC gratis per Gaming e Ufficio | Windows 10 e 11
 
-> Tasso is a free, open source (GPL-3.0) program for 64-bit Windows 10 and 11 that cleans, repairs and speeds up the PC for gaming (Tasso Gaming: Boost for smoother, steadier games with fewer stutters, Test Boost to measure real FPS, Optimize everything) or for work (Tasso Office: 109 office problems fixed with one button, such as printer, Wi-Fi, audio and Teams). The same installer adds Tasso Zip and Tasso PDF. Version 3.3.2, by Sergio Tassoni (Italy). Signed by "Open Source Developer Sergio Tassoni" (Certum). No ads, no account, no subscription.
+> Tasso is a free, open source (GPL-3.0) program for 64-bit Windows 10 and 11 that cleans, repairs and speeds up the PC for gaming (Tasso Gaming: Boost for smoother matches and steadier FPS, Test Boost to measure real FPS, Optimize everything) or for work (Tasso Office: 109 work problems you can fix with one button, such as printer, Wi-Fi, audio and Teams). The same installer adds Tasso Zip and Tasso PDF. Version 3.3.2, by Sergio Tassoni (Italy). Signed by “Open Source Developer Sergio Tassoni” (Certum). No ads, no account, no subscription.
 
-Tasso è un programma gratis e open source (GPL-3.0) per Windows 10 e 11 a 64 bit. Pulisce, ripara e velocizza il PC per giocare (Tasso Gaming: Boost per partite più fluide e stabili, con meno scatti; Test Boost che misura gli FPS veri) o per lavorare (Tasso Ufficio: 109 problemi del lavoro con un pulsante, come stampante, Wi-Fi, audio e Teams). Con lo stesso installatore arrivano Tasso Zip e Tasso PDF. Versione 3.3.2. Firmato, senza pubblicità e senza account.
+Tasso è un programma gratis e open source (GPL-3.0) per Windows 10 e 11 a 64 bit. Pulisce, ripara e velocizza il PC per giocare (Tasso Gaming: Boost per partite più fluide e FPS più stabili; Test Boost che misura gli FPS veri) o per lavorare (Tasso Ufficio: 109 problemi del lavoro con un pulsante, come stampante, Wi-Fi, audio e Teams). Con lo stesso installatore arrivano Tasso Zip e Tasso PDF. Versione 3.3.2. Firmato, senza pubblicità e senza account.
 
 Key facts: free · Windows 10/11 64-bit · administrator account · languages: Italian, English, Spanish, French, German · also: Tasso Remote (use the PC from the phone on the home Wi-Fi, off by default), Tasso Island (a small island on the screen edge with real PC numbers), in-game translator (Beta) · on purpose it does NOT clean the registry, does NOT "free RAM" continuously, does NOT install drivers from unknown websites · anonymous statistics are off until the user says yes.
 
@@ -23,6 +23,7 @@ Key facts: free · Windows 10/11 64-bit · administrator account · languages: I
 
 - [Source code on GitHub](https://github.com/sergiotassoni/tasso): GPL-3.0, folder `codice`
 - [Privacy (English)](https://sergiotassoni.github.io/tasso/en/privacy.html): every time Tasso connects to the internet, what is sent and when
+- [Termini e avvertenze / Terms and warnings](https://sergiotassoni.github.io/tasso/termini.html) (EN: https://sergiotassoni.github.io/tasso/en/terms.html)
 - [Privacy (italiano)](https://sergiotassoni.github.io/tasso/privacy.html)
 
 ## Guides (Italian)
